@@ -1,7 +1,8 @@
 <h1 align="center">Olá, eu sou o Anísio Munda 👋</h1>
 
 <p align="center">
-  <b>Software Engineer</b> · End-to-End Web & Mobile Solutions · Financial Systems & Data Analytics
+  <b>Software Engineer</b> · PHP · Symfony · Angular · Java · MySQL<br/>
+  Sistemas de Saúde, Faturação e Finanças · 🇦🇴 Angola
 </p>
 
 <p align="center">
@@ -11,81 +12,95 @@
 
 ---
 
-## 🇦🇴 Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou Engenheiro de Software focado no desenvolvimento de sistemas empresariais, plataformas digitais e soluções de software orientadas a problemas reais de negócio.
+Há mais de 5 anos construo software que hospitais e equipas financeiras usam no dia a dia.
 
-Tenho experiência em domínios críticos como **Saúde**, **Finanças**, **Business Intelligence** e **Sistemas Corporativos**, e atuo em todo o ciclo de vida do software: da análise de requisitos à arquitetura, desenvolvimento, integração e entrega.
+Trabalho no produto de ponta a ponta: levanto requisitos com as áreas de negócio, participo nas decisões de arquitetura, desenvolvo backend e frontend e entrego relatórios que apoiam decisões financeiras. Antes, como Engenheiro de Dados, desenvolvi processos ETL e dashboards de BI, por isso olho para o software também do ponto de vista dos dados que ele gera.
 
-## 🇬🇧 About me
+Gosto de problemas em que um erro custa caro, como **faturação**, **dados clínicos** e **finanças**, e de **infraestrutura reproduzível**: o meu ambiente de desenvolvimento roda inteiro em Docker Compose.
 
-I am a Software Engineer focused on designing and building enterprise applications, digital platforms, and reliable software systems.
-
-I have worked on solutions for critical domains such as **Healthcare**, **Finance**, **Business Intelligence** and **Enterprise Software**, across the whole software lifecycle: requirements analysis, software architecture, backend and frontend engineering, system integration and deployment automation.
+> 🇬🇧 Software Engineer with 5+ years building healthcare, billing and financial systems end to end: requirements, architecture, backend, frontend and reporting. Former Data Engineer (ETL & BI).
 
 ---
 
-## 🚀 Projetos em destaque · Featured projects
+## 🚀 Projetos pessoais · Personal projects
 
 ### 🏥 Ngola Health
 
-Plataforma de gestão de saúde · Healthcare management platform
+Plataforma de gestão hospitalar que desenvolvo a solo, do backend ao frontend.
 
-| Repositório | Descrição | Stack |
-|---|---|---|
-| [ngola-health-backend](https://github.com/AnisioMunda/ngola-health-backend) | BackEnd da aplicação de gestão de saúde | Java · Spring Boot |
-| [ngola-health-frontend](https://github.com/AnisioMunda/ngola-health-frontend) | Aplicação Frontend do Ngola Health | Angular · TypeScript · SCSS |
+**Módulos:** pacientes · triagem · episódios clínicos · internamento · agendamento · prescrições · farmácia · laboratório · equipamentos · recursos humanos · relatórios · portal do paciente · notificações · auditoria
 
-### 🔐 Segurança e processos em aplicações críticas
+| Repositório | Stack |
+|---|---|
+| [ngola-health-backend](https://github.com/AnisioMunda/ngola-health-backend) | Java 25 · Spring Boot · Spring Security (OAuth2 / JWT) · JPA · MySQL · Liquibase · OpenAPI · Actuator / Prometheus |
+| [ngola-health-frontend](https://github.com/AnisioMunda/ngola-health-frontend) | Angular · TypeScript · SCSS · Playwright (testes E2E) |
 
-Gestão de processos e segurança em aplicações críticas:
+### 🐳 Ambiente de desenvolvimento em containers
 
-- Authentication & Authorization
-- Security architecture
-- API protection
-- Microservices
+Arquitetura reutilizável para qualquer projeto, sem instalar ferramentas na máquina local:
+
+- **Nginx** como proxy reverso: ponto de entrada único que encaminha, por rota, para a API, o frontend ou WebSocket
+- **Angular** com dev server e hot-reload atrás do proxy
+- **Spring Boot** com autenticação stateless via **JWT**
+- **PostgreSQL** com migrações versionadas via **Liquibase**
+- **Redis** para cache e gestão de sessões
+- Tudo orquestrado com **Docker Compose**, cada serviço isolado no seu container
+
+---
+
+## 💼 Experiência · Experience
+
+**Engenheiro de Software** · Jupiter Systems & Solutions · *jun. 2022 – presente*<br/>
+Sistema de gestão hospitalar e faturação usado por mais de 25 unidades de saúde.
+- Módulos financeiros e de faturação
+- Integrações via API REST entre sistemas que antes não comunicavam
+- Relatórios financeiros e estatísticos e dashboards de BI com KPIs para a gestão
+- Modelação e otimização de bases de dados relacionais
+- Levantamento de requisitos e decisões de arquitetura
+
+**Engenheiro de Dados** · Jupiter Systems & Solutions · *nov. 2021 – mai. 2022*<br/>
+Processos ETL, integração de dados de várias fontes, dashboards de BI, KPIs e modelação de dados analíticos.
+
+**Estagiário de Desenvolvimento Web** · Jupiter Systems & Solutions · *mai. 2021 – out. 2021*
+
+**Desenvolvedor Web** · IDN PRO · *fev. 2021 – mai. 2021*<br/>
+Aplicações web, frontend e backend, integração de APIs e modelação de bases de dados.
 
 ---
 
 ## 🛠 Tech Stack
 
-**Backend**
+**Stack principal**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-**Frontend**
-
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Mobile**
+**Também trabalho com**
 
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-**DevOps & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Engenharia · Engineering:** REST APIs · Microservices · Database Design · Software Architecture · CI/CD
+**Mais:** REST APIs · SQL · Jasper Reports · Liquibase · WSO2 · CI/CD · ETL & Business Intelligence · Arquitetura de sistemas
 
 ---
 
-## 🎯 Áreas de interesse · Areas of interest
+## 🎓 Formação · Education
 
-Enterprise Applications · Digital Transformation · Software Architecture · System Integration · Business Platforms
+**Licenciatura em Engenharia Informática**, especialidade em Informática de Gestão<br/>
+Universidade Privada de Angola (UPRA) · 2016 – 2021
 
-## 📐 Engineering Principles
-
-- Architecture before implementation
-- Simplicity over unnecessary complexity
-- Documentation as part of the product
-- Automated quality assurance
-- Continuous learning
+**Certificação:** Desenvolvimento Ágil de Software: Programação em Pares e em Grupo · LinkedIn · 2022
 
 ---
 
@@ -99,5 +114,6 @@ Enterprise Applications · Digital Transformation · Software Architecture · Sy
 ---
 
 <p align="center">
+  <i>"As ferramentas mudam todos os anos, os fundamentos não."</i><br/><br/>
   <b>Anísio Munda · Software Engineer</b>
 </p>
