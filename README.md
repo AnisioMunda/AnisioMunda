@@ -107,8 +107,12 @@ Universidade Privada de Angola (UPRA) · 2016 – 2021
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=AnisioMunda&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AnisioMunda&layout=compact&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AnisioMunda&theme=default" alt="GitHub stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AnisioMunda&theme=default" alt="Top languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AnisioMunda&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
